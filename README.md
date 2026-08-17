@@ -1,3 +1,5 @@
+
+
 <div align="center">
   <h1>iMole</h1>
   <p><em>🐹 Back up, clean, and slim down your iPhone from the terminal.</em></p>
@@ -43,7 +45,7 @@ the originals from my iPhone
 
 ```
 Free up 50GB from my iPhone by backing up old videos and photos, then
-deleting the verified backups
+deleting the verified originals
 ```
 
 **Install**
